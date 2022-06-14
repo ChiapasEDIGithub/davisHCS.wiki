@@ -9,7 +9,9 @@ davisHCS is a .NET 5.0 C# project aimed at creating a very simple mock managed c
 ## Command Line Arguments
 
 `davisHCS.exe "<SQL Server database connection string>" INIT`
+
 `davisHCS.exe "<SQL Server database connection string>" ELIG <# of days>`
+
 `davisHCS.exe "<SQL Server database connection string>" ELIG <specific date in the format of YYYY-MM-DD>`
 
 `INIT` will create the database indicated in the connection string, deleting it first if it exists.  It will then create a sample member population of 10000, some with children and spouses linked to an adult subscriber, at fictitious addresses within San Francisco, all having an eligibility starting on January 1st, 2022.  It will also generate a number of providers speaking various languages, which is used to conduct a primitive PCP auto-assignment to the member population.
